@@ -1,0 +1,2 @@
+# video_summary_and_classification
+動画を構造化して、要約や分類を実施し、検索できるようにするデモ
